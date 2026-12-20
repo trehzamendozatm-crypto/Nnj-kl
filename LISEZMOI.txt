@@ -1,0 +1,26 @@
+SITE + BOT - VERSION 5
+=======================
+Démarrage : node server.js   (Node 18 ou plus, aucune dépendance)
+
+RENDER
+- Start Command : node server.js
+- Variables : BOT_TOKEN (token du bot, jamais sur GitHub), ADMIN_ID (votre ID Telegram)
+- Optionnel : SITE_URL (https://votre-site.onrender.com, sinon détecté automatiquement)
+- IMPORTANT : ajoutez un Persistent Disk monté sur /var/data et la variable DATA_DIR=/var/data.
+  Sans disque, les profils, publications et plans payés sont perdus à chaque redémarrage.
+- Déposez TOUS les fichiers à la racine du dépôt (comme dans ce zip).
+
+NOUVEAUTES V5
+- Plans Plus 5 EUR, Pro 15 EUR, Business 20,5 EUR (30 jours, paiement unique, étoiles Telegram).
+  Les étoiles sont modifiables dans market.js (PLANS.stars).
+- Commencer à vendre : profils vendeurs, 8 modèles, 24 styles, 9 motifs animés, 54 badges.
+- Messagerie : stickers, GIF (création incluse), vocal avec onde, légende, vue unique, suppression visible.
+- Live : lecture auto, appui = pause, double appui = like.
+- Niveaux, certification sur demande, signalements, export et suppression de compte.
+
+COMMANDES ADMIN AJOUTEES (les anciennes sont inchangées)
+/boost ID [jours]   /unboost ID   /certif   /plan ID plus|pro|business [jours]
+/nom site|bot Nouveau nom   /signalements
+Nom par défaut : Cauminute (site) et Cauminute Bot (bot).
+
+A RELIRE : les textes Conditions / Confidentialité / Remboursement (7 jours) sont des modèles.
